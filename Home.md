@@ -17,6 +17,14 @@
     * **张正友平面标定法**
     * 基于 GPU 的大视场景物畸变实时校正算法（GBGC）
 
+
+### 静态场景运动目标检测
+* 纹理特征
+  + 原型LBP算子（OLBP）
+  + 扩展LBP算子（ELBP）
+  + 旋转不变的LBP算子
+  + LBP纹理统一模式（ULBP）
+
 ### 物体检测问题
 * Region CNN（R-CNN）
 * Faster R-CNN
