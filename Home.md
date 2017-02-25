@@ -26,9 +26,12 @@
 ### 基于深度学习的物体跟踪
 * DLT(NIPS2013) DLT是第一个把深度模型运用在单目标跟踪任务上的跟踪算法
 * SO-DLT(arXiv2015) SO-DLT延续了DLT利用非跟踪数据预训练加在线微调的策略，来解决跟踪过程中训练数据不足的问题，同时也对DLT存在的问题做了很大的改进
-* FCNT(ICCV15) 主要思路是提取深度特征，之后利用相关滤波器确定最终的bounding-box
-* Hierarchical Convolutional Feature
-* MDNet(CVPR2016)
-* RTT(CVPR16)
-* DeepTracking: Seeing Beyond Seeing Using Recurrent Neural Networks(AAAI16)
+* 利用现有大规模分类数据集预训练的CNN分类网络提取特征
+  + FCNT(ICCV15) 主要思路是提取深度特征，之后利用相关滤波器确定最终的bounding-box
+  + Hierarchical Convolutional Feature
+* 利用跟踪序列预训练，在线跟踪时微调
+   + MDNet(CVPR2016)
+* 运用递归神经网络进行目标跟踪
+   + RTT(CVPR16)
+   + DeepTracking: Seeing Beyond Seeing Using Recurrent Neural Networks(AAAI16)
 
