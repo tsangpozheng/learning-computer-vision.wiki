@@ -1,3 +1,11 @@
+## 知识结构
+
+* 运动目标检测
+  + 光流法
+    * 微分法（梯度法），有HS算法，LK算法
+  + 帧差法
+  + 背景差法
+
 ### 物体检测问题
 * Region CNN（R-CNN）
 * Faster R-CNN
@@ -18,3 +26,4 @@
 * MDNet(CVPR2016)
 * RTT(CVPR16)
 * DeepTracking: Seeing Beyond Seeing Using Recurrent Neural Networks(AAAI16)
+
