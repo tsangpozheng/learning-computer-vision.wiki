@@ -54,3 +54,6 @@
    + RTT(CVPR16)
    + DeepTracking: Seeing Beyond Seeing Using Recurrent Neural Networks(AAAI16)
 
+## 库
+The Point Cloud Library (PCL) is a standalone, large scale, open project for 2D/3D image and point cloud processing.
+http://www.pointclouds.org/
