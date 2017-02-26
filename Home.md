@@ -74,6 +74,16 @@ http://www.pointclouds.org/
 ### 图片分类
 * http://image-net.org/
 
-## 人体行为识别
+### 人体行为识别
 * http://crcv.ucf.edu/data/
 
+### 行人数据库
+* http://cbcl.mit.edu/software-datasets/PedestrianData.html
+* http://pascal.inrialpes.fr/data/human/
+* http://www.gavrila.net/Datasets/Daimler_Pedestrian_Benchmark_D/daimler_pedestrian_benchmark_d.html
+* http://www.vision.caltech.edu/Image_Datasets/CaltechPedestrians/
+* https://www.mpi-inf.mpg.de/departments/computer-vision-and-multimodal-computing/research/people-detection-pose-estimation-and-tracking/multi-cue-onboard-pedestrian-detection/
+* http://www.cvlibs.net/datasets/kitti/index.php
+* https://data.vision.ee.ethz.ch/cvl/aess/dataset/
+* http://adas.cvc.uab.es/site/
+* http://iris.usc.edu/Vision-Users/OldUsers/bowu/DatasetWebpage/dataset.html
