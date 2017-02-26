@@ -43,11 +43,11 @@
 产生式方法运用生成模型描述目标的表观特征，之后通过搜索候选目标来最小化重构误差
 * 判别式(discriminative model)
 判别式方法通过训练分类器来区分目标和背景
+* TLD（Tracking-Learning-Detection）[学习](http://blog.csdn.net/zouxy09/article/details/7893011)
 
 ### 基于深度学习的物体跟踪
 * DLT(NIPS2013) DLT是第一个把深度模型运用在单目标跟踪任务上的跟踪算法
 * SO-DLT(arXiv2015) SO-DLT延续了DLT利用非跟踪数据预训练加在线微调的策略，来解决跟踪过程中训练数据不足的问题，同时也对DLT存在的问题做了很大的改进
-* TLD（Tracking-Learning-Detection）[学习](http://blog.csdn.net/zouxy09/article/details/7893011)
 * 利用现有大规模分类数据集预训练的CNN分类网络提取特征
   + FCNT(ICCV15) 主要思路是提取深度特征，之后利用相关滤波器确定最终的bounding-box
   + Hierarchical Convolutional Feature
