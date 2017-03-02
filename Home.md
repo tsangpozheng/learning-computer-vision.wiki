@@ -44,6 +44,7 @@
 * 判别式(discriminative model)
 判别式方法通过训练分类器来区分目标和背景
 * TLD（Tracking-Learning-Detection）[学习](http://blog.csdn.net/zouxy09/article/details/7893011)
+* CT（Real-time Compressive Tracking）[学习](http://blog.csdn.net/zouxy09/article/details/14222605)
 
 ### 基于深度学习的物体跟踪
 * DLT(NIPS2013) DLT是第一个把深度模型运用在单目标跟踪任务上的跟踪算法
