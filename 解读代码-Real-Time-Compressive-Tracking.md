@@ -1,0 +1,1 @@
+论文提价的Random Measurement Matrix并没有用一个大矩阵表示，而是化身为50个Haar like特征，通过函数CompressiveTracker::HaarFeature生成。单个特征里面有2-3个矩形区域对应权重+-1，其实就是Random Measurement Matrix的非零元素。
